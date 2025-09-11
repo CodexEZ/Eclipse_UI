@@ -13,7 +13,7 @@ export function NavBar({ items, setDark }: { items: NavBarItem[], setDark:()=>vo
     const [isDark, setIsDark]= useState(false)
   return (
     <div>
-    <div className="relative flex gap-6 py-1 px-1 rounded-4xl bg-background text-foreground border-foreground border-1 ">
+    <div className="relative flex gap-6 py-1 px-1 rounded-4xl bg-background text-foreground border-foreground border ">
         {items.map((item) => (
             <NavLink
             key={item.link}
@@ -68,7 +68,7 @@ export function NavBar({ items, setDark }: { items: NavBarItem[], setDark:()=>vo
                 className="absolute z-10 "
                 transition={{delay:isDark?0.4:0.1,duration:isDark?0.4:0.1}}
                 >
-                    <img src={star} alt="star" className="w-4 h-4"/>
+                    <img src="https://i.postimg.cc/L67hQ0S6/image-removebg-preview.png" alt="star" className="w-4 h-4"/>
                 </motion.div>
             </div>
         </div>
